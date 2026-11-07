@@ -1,0 +1,20 @@
+package com.company.taskmanager.activity.enums;
+
+public enum ActivityAction {
+    TASK_CREATED,
+    TASK_UPDATED,
+    TASK_ASSIGNED,
+    TASK_UNASSIGNED,
+    STATUS_CHANGED,
+    TASK_DELETED,
+    COMMENT_CREATED,
+    COMMENT_UPDATED,
+    COMMENT_DELETED,
+    PROJECT_CREATED,
+    PROJECT_UPDATED,
+    PROJECT_ARCHIVED,
+    PROJECT_RESTORED,
+    PROJECT_MEMBER_ADDED,
+    PROJECT_MEMBER_REMOVED
+}
+
